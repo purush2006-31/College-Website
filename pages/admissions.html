@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions & Courses Offered | Apex Institute of Technology</title>
+    <meta name="description" content="Apply for admissions at Apex Institute of Technology. Explore course eligibilities, intake, fee structures, scholarships, and fill out the application form.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- Preloader Screen -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container navbar">
+            <a href="../index.html" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="logo-text">
+                    APEX TECH
+                    <span>INSTITUTE OF TECHNOLOGY</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu Links -->
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="about.html">About <i class="fas fa-chevron-down" style="font-size: 0.75rem;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html#history">History</a></li>
+                        <li><a href="about.html#vision">Vision & Mission</a></li>
+                        <li><a href="about.html#messages">Messages</a></li>
+                        <li><a href="about.html#accreditations">Accreditations</a></li>
+                    </ul>
+                </li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="admissions.html" class="active">Admissions</a></li>
+                <li><a href="placements.html">Placements</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- Controls (Theme Switch, Apply Now, Hamburger) -->
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="#apply-form" class="apply-btn">Apply Now</a>
+                <button id="hamburger" class="hamburger" aria-label="Open Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-overlay" class="mobile-nav-overlay"></div>
+    <nav id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <span class="logo-text" style="color: var(--text-primary);">
+                APEX TECH
+            </span>
+            <button id="mobile-nav-close" class="mobile-nav-close" aria-label="Close Navigation Menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li>
+                <a href="#">About <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-dropdown">
+                    <li><a href="about.html#history">History</a></li>
+                    <li><a href="about.html#vision">Vision & Mission</a></li>
+                    <li><a href="about.html#messages">Messages</a></li>
+                </ul>
+            </li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Banner Section -->
+    <section class="page-banner" style="background-image: url('../assets/images/campus/hero3.png');">
+        <div class="container page-banner-content">
+            <div class="breadcrumbs">
+                <a href="../index.html">Home</a>
+                <span>/</span>
+                <span>Admissions</span>
+            </div>
+            <h1>Courses & Admissions</h1>
+        </div>
+    </section>
+
+    <!-- Courses Offered Section -->
+    <section class="section container" data-reveal="slide-up">
+        <div class="section-header">
+            <h2>Courses Offered</h2>
+            <p>Our dynamic curriculum is structured to support innovation and high engineering accuracy.</p>
+        </div>
+
+        <div class="courses-container">
+            <!-- Undergraduate Courses -->
+            <div>
+                <h3 class="course-group-title">Undergraduate (UG) Programs</h3>
+                <div class="grid-2">
+                    
+                    <!-- B.Tech -->
+                    <div class="card" style="padding: 24px;">
+                        <h4 style="color: var(--primary);">B.Tech (Bachelor of Technology)</h4>
+                        <p style="font-size: 0.9rem;">Specializations in CSE, IT, AI & Data Science, ECE, EEE, ME, and Civil Engineering.</p>
+                        <div class="course-card-details">
+                            <div class="course-detail-item"><span>Duration</span>4 Years</div>
+                            <div class="course-detail-item"><span>Eligibility</span>10+2 with PCM (min 60%)</div>
+                            <div class="course-detail-item"><span>Annual Intake</span>720 Seats</div>
+                        </div>
+                    </div>
+
+                    <!-- BCA -->
+                    <div class="card" style="padding: 24px;">
+                        <h4 style="color: var(--secondary);">BCA (Bachelor of Computer Applications)</h4>
+                        <p style="font-size: 0.9rem;">A strong foundation in computer application development, database management, and programming.</p>
+                        <div class="course-card-details">
+                            <div class="course-detail-item"><span>Duration</span>3 Years</div>
+                            <div class="course-detail-item"><span>Eligibility</span>10+2 with Maths (min 50%)</div>
+                            <div class="course-detail-item"><span>Annual Intake</span>120 Seats</div>
+                        </div>
+                    </div>
+
+                    <!-- BBA -->
+                    <div class="card" style="padding: 24px;">
+                        <h4 style="color: var(--accent);">BBA (Bachelor of Business Administration)</h4>
+                        <p style="font-size: 0.9rem;">Focuses on standard business operations, sales models, marketing analytics, and management.</p>
+                        <div class="course-card-details">
+                            <div class="course-detail-item"><span>Duration</span>3 Years</div>
+                            <div class="course-detail-item"><span>Eligibility</span>10+2 (any stream, min 50%)</div>
+                            <div class="course-detail-item"><span>Annual Intake</span>180 Seats</div>
+                        </div>
+                    </div>
+
+                    <!-- B.Com -->
+                    <div class="card" style="padding: 24px;">
+                        <h4 style="color: var(--primary-light);">B.Com (Honours)</h4>
+                        <p style="font-size: 0.9rem;">Focuses on accounting principles, corporate laws, business auditing, and fiscal economics.</p>
+                        <div class="course-card-details">
+                            <div class="course-detail-item"><span>Duration</span>3 Years</div>
+                            <div class="course-detail-item"><span>Eligibility</span>10+2 with Commerce (min 50%)</div>
+                            <div class="course-detail-item"><span>Annual Intake</span>60 Seats</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Postgraduate Courses -->
+            <div>
+                <h3 class="course-group-title">Postgraduate (PG) Programs</h3>
+                <div class="grid-3">
+                    
+                    <!-- M.Tech -->
+                    <div class="card" style="padding: 24px;">
+                        <h4 style="color: var(--primary);">M.Tech (Master of Technology)</h4>
+                        <p style="font-size: 0.85rem;">Offered in Computer Science & VLSI Systems Design.</p>
+                        <div class="course-card-details" style="grid-template-columns: 1fr;">
+                            <div class="course-detail-item"><span>Duration</span>2 Years</div>
+                            <div class="course-detail-item"><span>Eligibility</span>B.Tech/B.E with GATE score</div>
+                            <div class="course-detail-item"><span>Annual Intake</span>36 Seats</div>
+                        </div>
+                    </div>
+
+                    <!-- MBA -->
+                    <div class="card" style="padding: 24px;">
+                        <h4 style="color: var(--accent);">MBA</h4>
+                        <p style="font-size: 0.85rem;">Specialization in Finance, HR, Marketing, & Data Analytics.</p>
+                        <div class="course-card-details" style="grid-template-columns: 1fr;">
+                            <div class="course-detail-item"><span>Duration</span>2 Years</div>
+                            <div class="course-detail-item"><span>Eligibility</span>Graduation with CAT/MAT score</div>
+                            <div class="course-detail-item"><span>Annual Intake</span>120 Seats</div>
+                        </div>
+                    </div>
+
+                    <!-- MCA -->
+                    <div class="card" style="padding: 24px;">
+                        <h4 style="color: var(--secondary);">MCA</h4>
+                        <p style="font-size: 0.85rem;">Advanced studies in mobile architectures, cloud, and computing labs.</p>
+                        <div class="course-card-details" style="grid-template-columns: 1fr;">
+                            <div class="course-detail-item"><span>Duration</span>2 Years</div>
+                            <div class="course-detail-item"><span>Eligibility</span>BCA/B.Sc (Comp Sci) - min 50%</div>
+                            <div class="course-detail-item"><span>Annual Intake</span>120 Seats</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Section & Application Form -->
+    <section class="section section-bg">
+        <div class="container admission-container">
+            <!-- Left Info column -->
+            <div data-reveal="slide-up">
+                <div class="admission-info-card">
+                    <h3 style="margin-bottom: 20px; color: var(--primary);"><i class="fas fa-list-ol"></i> Admission Process</h3>
+                    <div class="steps-list">
+                        <div class="step-item">
+                            <div class="step-title">Step 1: Application Form</div>
+                            <p style="font-size: 0.9rem; margin-bottom: 0;">Fill out the online application form on the right or visit campus to register.</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-title">Step 2: Document Verification</div>
+                            <p style="font-size: 0.9rem; margin-bottom: 0;">Submit copies of your certificates, scorecards, and ID proofs for verification.</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-title">Step 3: Counselling & Merit Check</div>
+                            <p style="font-size: 0.9rem; margin-bottom: 0;">Shortlisted candidates will be invited for online/offline counselling based on JEE/CAT scores or 12th merit.</p>
+                        </div>
+                        <div class="step-item" style="padding-bottom: 0;">
+                            <div class="step-title">Step 4: Fee Payment & Booking</div>
+                            <p style="font-size: 0.9rem; margin-bottom: 0;">Deposit semester admission fees to book your seat.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admission-info-card">
+                    <h3 style="margin-bottom: 15px; color: var(--secondary);"><i class="fas fa-file-invoice"></i> Fee & Scholarships</h3>
+                    <p style="font-size: 0.95rem;"><strong>Average Fee Structure:</strong> UG courses range from 1,20,000 to 1,80,000 INR per year. PG courses range from 1,00,000 to 1,50,000 INR per year.</p>
+                    <p style="font-size: 0.95rem;"><strong>Scholarships Schemes:</strong>
+                        <br>🥇 100% tuition concession for CBSE Board rank holders (above 95%).
+                        <br>🥈 50% tuition concession for JEE Main rank holders (under 25,000).
+                        <br>🥉 Sports concessions for State and National medalists.
+                    </p>
+                </div>
+
+                <div class="admission-info-card" style="margin-bottom: 0;">
+                    <h3 style="margin-bottom: 15px; color: var(--accent);"><i class="fas fa-file-pdf"></i> Required Documents</h3>
+                    <ul style="list-style: square; padding-left: 20px; font-size: 0.9rem;">
+                        <li>10th & 12th Board Marksheets (original + photocopy)</li>
+                        <li>JEE Main / CAT / MAT Scorecards</li>
+                        <li>Transfer and Character Certificates</li>
+                        <li>Category Certificate (if applicable)</li>
+                        <li>4 Passport-sized Photographs</li>
+                        <li>Government ID proof (Aadhaar Card)</li>
+                    </ul>
+                    <button class="btn btn-primary download-brochure-btn" style="margin-top: 20px; width: 100%;">
+                        <i class="fas fa-download"></i> Download Admissions Brochure
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Application Form column -->
+            <div id="apply-form" data-reveal="slide-left">
+                <div class="contact-form-card">
+                    <h3 style="margin-bottom: 20px; font-size: 1.6rem; text-align: center;">
+                        Online Application
+                    </h3>
+                    <p style="font-size: 0.9rem; text-align: center; margin-bottom: 30px;">
+                        Save progress automatically. Fill details to register.
+                    </p>
+                    <form id="admission-form">
+                        
+                        <div class="form-group">
+                            <label for="student-name">Full Name <span style="color:#ef4444;">*</span></label>
+                            <input type="text" id="student-name" name="name" class="form-control" placeholder="Enter your full name">
+                            <div class="form-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="student-email">Email Address <span style="color:#ef4444;">*</span></label>
+                            <input type="email" id="student-email" name="email" class="form-control" placeholder="Enter your email address">
+                            <div class="form-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="student-phone">Phone Number <span style="color:#ef4444;">*</span></label>
+                            <input type="tel" id="student-phone" name="phone" class="form-control" placeholder="Enter 10-digit mobile number">
+                            <div class="form-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="student-course">Course Preference <span style="color:#ef4444;">*</span></label>
+                            <select id="student-course" name="course" class="form-control" style="height: 50px;">
+                                <option value="">Select course...</option>
+                                <option value="B.Tech-CSE">B.Tech (Computer Science)</option>
+                                <option value="B.Tech-ECE">B.Tech (Electronics)</option>
+                                <option value="B.Tech-ME">B.Tech (Mechanical)</option>
+                                <option value="BCA">BCA</option>
+                                <option value="BBA">BBA</option>
+                                <option value="B.Com">B.Com</option>
+                                <option value="M.Tech">M.Tech</option>
+                                <option value="MBA">MBA</option>
+                                <option value="MCA">MCA</option>
+                            </select>
+                            <div class="form-error"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="student-message">Queries / Board Marks %</label>
+                            <textarea id="student-message" name="message" class="form-control" rows="4" placeholder="Enter board marks or ask admissions team..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; height: 50px; font-weight:700;">
+                            Submit Application
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-widget footer-about">
+                <a href="../index.html" class="footer-logo">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="footer-logo-text">
+                        APEX TECH
+                        <span>INSTITUTE OF TECHNOLOGY</span>
+                    </div>
+                </a>
+                <p>Nurturing professional engineers and leaders since 1999. Fully accredited and globally recognized research institution.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About College</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="placements.html">Placements</a></li>
+                    <li><a href="events.html">Upcoming Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Departments</h3>
+                <ul class="footer-links">
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Information Technology</a></li>
+                    <li><a href="departments.html">Artificial Intelligence</a></li>
+                    <li><a href="departments.html">Electronics & Comm</a></li>
+                    <li><a href="departments.html">Civil Engineering</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget footer-contact">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>100 Apex University Road, Technology Campus, India</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>admissions@apextech.edu</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Apex Institute of Technology. All Rights Reserved. Designed with Excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top" aria-label="Scroll to Top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="../script.js"></script>
+</body>
+</html>

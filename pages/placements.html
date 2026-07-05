@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Records & Top Recruiters | Apex Institute of Technology</title>
+    <meta name="description" content="Explore recruitment records, salary packages, corporate ties, internship cells, and statistics for placements at Apex Institute of Technology.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- Preloader Screen -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container navbar">
+            <a href="../index.html" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="logo-text">
+                    APEX TECH
+                    <span>INSTITUTE OF TECHNOLOGY</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu Links -->
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="about.html">About <i class="fas fa-chevron-down" style="font-size: 0.75rem;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html#history">History</a></li>
+                        <li><a href="about.html#vision">Vision & Mission</a></li>
+                        <li><a href="about.html#messages">Messages</a></li>
+                        <li><a href="about.html#accreditations">Accreditations</a></li>
+                    </ul>
+                </li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="placements.html" class="active">Placements</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- Controls (Theme Switch, Apply Now, Hamburger) -->
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="admissions.html#apply-form" class="apply-btn">Apply Now</a>
+                <button id="hamburger" class="hamburger" aria-label="Open Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-overlay" class="mobile-nav-overlay"></div>
+    <nav id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <span class="logo-text" style="color: var(--text-primary);">
+                APEX TECH
+            </span>
+            <button id="mobile-nav-close" class="mobile-nav-close" aria-label="Close Navigation Menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li>
+                <a href="#">About <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-dropdown">
+                    <li><a href="about.html#history">History</a></li>
+                    <li><a href="about.html#vision">Vision & Mission</a></li>
+                    <li><a href="about.html#messages">Messages</a></li>
+                </ul>
+            </li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Banner Section -->
+    <section class="page-banner" style="background-image: url('../assets/images/campus/hero1.png');">
+        <div class="container page-banner-content">
+            <div class="breadcrumbs">
+                <a href="../index.html">Home</a>
+                <span>/</span>
+                <span>Placements</span>
+            </div>
+            <h1>Placement Records</h1>
+        </div>
+    </section>
+
+    <!-- Placement Numeric Counter -->
+    <section class="section container" data-reveal="fade-in">
+        <div class="section-header">
+            <h2>Placement Milestones</h2>
+            <p>Our training cell matches student capabilities with industry requirements, generating consistent success rates.</p>
+        </div>
+        <div class="stats-container">
+            <div class="stats-grid">
+                <div>
+                    <div class="stat-num" data-target="98" data-suffix="%">0</div>
+                    <div class="stat-label">Placement Percentage</div>
+                </div>
+                <div>
+                    <div class="stat-num" data-target="30" data-prefix="₹" data-suffix=" LPA">0</div>
+                    <div class="stat-label">Highest Package</div>
+                </div>
+                <div>
+                    <div class="stat-num" data-target="6" data-prefix="₹" data-suffix=".8 LPA">0</div>
+                    <div class="stat-label">Average Package</div>
+                </div>
+                <div>
+                    <div class="stat-num" data-target="150" data-suffix="+">0</div>
+                    <div class="stat-label">Active Recruiters</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Recruiters Section -->
+    <section class="section section-bg" data-reveal="slide-up">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Top Recruiters</h2>
+                <p>AIT has continuous campus drives with top tech consultancies and engineering companies globally.</p>
+            </div>
+            <div class="recruiters-grid">
+                <div class="recruiter-logo">TCS</div>
+                <div class="recruiter-logo">Infosys</div>
+                <div class="recruiter-logo">Wipro</div>
+                <div class="recruiter-logo">Accenture</div>
+                <div class="recruiter-logo">Cognizant</div>
+                <div class="recruiter-logo">Capgemini</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Cell & Training Section -->
+    <section class="section container" data-reveal="slide-up">
+        <div class="grid-2">
+            <div>
+                <h2 style="font-size: 2.2rem; font-family: var(--font-heading); margin-bottom: 20px;">
+                    Internship Cell & Training Programs
+                </h2>
+                <p>AIT makes industry internships mandatory for pre-final year students. Our dedicated Training and Placement (T&P) Cell guides student preparations beginning in the 5th semester.</p>
+                <p>Our training programs feature:</p>
+                <ul style="list-style: square; padding-left: 20px; margin-bottom: 20px;">
+                    <li style="margin-bottom: 8px;"><strong>Aptitude & Logical Practice:</strong> Daily numeric problem solving and logic workshops.</li>
+                    <li style="margin-bottom: 8px;"><strong>Coding Bootcamp:</strong> Advanced tracks in Java, Python, C++, and DSA algorithms.</li>
+                    <li style="margin-bottom: 8px;"><strong>Mock Interviews:</strong> Review rounds with industry experts and HR directors.</li>
+                    <li style="margin-bottom: 0;"><strong>Personality Grooming:</strong> Sessions on soft skills, communications, and presentations.</li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary">Connect with Placement Cell</a>
+            </div>
+            <div class="card" style="padding: 40px; border-left: 5px solid var(--accent); background-color: var(--bg-secondary);">
+                <h3 style="margin-bottom: 20px;"><i class="fas fa-hand-holding-usd" style="color: var(--accent);"></i> Internship Highlights</h3>
+                <p>Our students regularly secure paid internships during their graduation, allowing them to gain real work experiences.</p>
+                <p><strong>Top Internship Roles:</strong>
+                    <br>💻 Software Development Interns
+                    <br>📊 Data Engineering Interns
+                    <br>⚡ Embedded VLSI Design trainees
+                    <br>📈 Business Development Executives
+                </p>
+                <p style="margin-bottom: 0;"><strong>Stipend Ranges:</strong> Average stipend scales from 15,000 to 45,000 INR per month.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-widget footer-about">
+                <a href="../index.html" class="logo">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="footer-logo-text">
+                        APEX TECH
+                        <span>INSTITUTE OF TECHNOLOGY</span>
+                    </div>
+                </a>
+                <p>Nurturing professional engineers and leaders since 1999. Fully accredited and globally recognized research institution.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About College</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="placements.html">Placements</a></li>
+                    <li><a href="events.html">Upcoming Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Departments</h3>
+                <ul class="footer-links">
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Information Technology</a></li>
+                    <li><a href="departments.html">Artificial Intelligence</a></li>
+                    <li><a href="departments.html">Electronics & Comm</a></li>
+                    <li><a href="departments.html">Civil Engineering</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget footer-contact">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>100 Apex University Road, Technology Campus, India</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>admissions@apextech.edu</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Apex Institute of Technology. All Rights Reserved. Designed with Excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top" aria-label="Scroll to Top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="../script.js"></script>
+</body>
+</html>

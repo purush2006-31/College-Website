@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Apex Institute of Technology | Legacy & Mission</title>
+    <meta name="description" content="Explore the legacy, mission, vision, and accreditation details of Apex Institute of Technology. Learn about our leadership and global rankings.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- Preloader Screen -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container navbar">
+            <a href="../index.html" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="logo-text">
+                    APEX TECH
+                    <span>INSTITUTE OF TECHNOLOGY</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu Links -->
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="about.html" class="active">About <i class="fas fa-chevron-down" style="font-size: 0.75rem;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#history">History</a></li>
+                        <li><a href="#vision">Vision & Mission</a></li>
+                        <li><a href="#messages">Messages</a></li>
+                        <li><a href="#accreditations">Accreditations</a></li>
+                    </ul>
+                </li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="placements.html">Placements</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- Controls (Theme Switch, Apply Now, Hamburger) -->
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="admissions.html#apply-form" class="apply-btn">Apply Now</a>
+                <button id="hamburger" class="hamburger" aria-label="Open Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-overlay" class="mobile-nav-overlay"></div>
+    <nav id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <span class="logo-text" style="color: var(--text-primary);">
+                APEX TECH
+            </span>
+            <button id="mobile-nav-close" class="mobile-nav-close" aria-label="Close Navigation Menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li>
+                <a href="#">About <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-dropdown">
+                    <li><a href="#history">History</a></li>
+                    <li><a href="#vision">Vision & Mission</a></li>
+                    <li><a href="#messages">Messages</a></li>
+                </ul>
+            </li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Banner Section -->
+    <section class="page-banner" style="background-image: url('../assets/images/campus/hero1.png');">
+        <div class="container page-banner-content">
+            <div class="breadcrumbs">
+                <a href="../index.html">Home</a>
+                <span>/</span>
+                <span>About Us</span>
+            </div>
+            <h1>About College</h1>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="section container" data-reveal="slide-up">
+        <div class="grid-2">
+            <div>
+                <h2 style="font-size: 2.2rem; font-family: var(--font-heading); margin-bottom: 20px;">
+                    Our Illustrious Legacy
+                </h2>
+                <p>Established in 1999, Apex Institute of Technology (AIT) was founded with the sole purpose of bridging the gap between textbook instruction and state-of-the-art technological applications. What started with just two departments has now grown into a sprawling multidisciplinary campus with 9 major divisions spanning B.Tech, MCA, and MBA degrees.</p>
+                <p>Over the last 27 years, AIT has produced more than 25,000 engineers, managers, and research fellows who are currently leading technology systems, establishing unicorns, and driving research groups globally.</p>
+            </div>
+            <div>
+                <img src="../assets/images/campus/hero1.png" alt="AIT Legacy Campus Building" style="border-radius: var(--border-radius); box-shadow: var(--shadow-lg);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision" class="section section-bg" data-reveal="fade-in">
+        <div class="container">
+            <div class="grid-2" style="gap: 40px;">
+                <div class="card" style="padding: 40px; border-top: 5px solid var(--primary);">
+                    <i class="fas fa-eye" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 15px;">Our Vision</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">"To emerge as a premier center of technology, engineering, and research globally, producing skilled and empathetic leaders who drive progress, foster innovation, and commit themselves to global human welfare."</p>
+                </div>
+                <div class="card" style="padding: 40px; border-top: 5px solid var(--accent);">
+                    <i class="fas fa-bullseye" style="font-size: 3rem; color: var(--accent); margin-bottom: 20px;"></i>
+                    <h2 style="font-size: 1.8rem; margin-bottom: 15px;">Our Mission</h2>
+                    <p style="font-size: 0.95rem; margin-bottom: 8px;">🚀 <strong>Excellence in Academics:</strong> Deliver rigorous curriculum aligned with industry goals and top university frameworks.</p>
+                    <p style="font-size: 0.95rem; margin-bottom: 8px;">🔬 <strong>Research Ecosystem:</strong> Promote research opportunities by supplying modern labs, research grants, and incubation centers.</p>
+                    <p style="font-size: 0.95rem; margin-bottom: 0;">🤝 <strong>Ethical Growth:</strong> Cultivate social responsibility, ethical entrepreneurship, and leadership characteristics among students.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Messages Section -->
+    <section id="messages" class="section container">
+        <div class="section-header">
+            <h2>From Leadership Desks</h2>
+            <p>Our vision is executed daily under the direction of industry stalwarts, scholars, and technical leads.</p>
+        </div>
+
+        <!-- Chairman Message -->
+        <div class="message-card" data-reveal="slide-up">
+            <div class="message-img">
+                <!-- Using an SVG representation for leadership photo placeholder for rich style -->
+                <div style="background-color: var(--bg-tertiary); width:100%; height:100%; display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-user-tie" style="font-size: 6rem; color: var(--text-light);"></i>
+                </div>
+            </div>
+            <div class="message-content">
+                <h3>Dr. Satish K. Bansal</h3>
+                <div class="message-designation">Chairman, Apex Group of Institutions</div>
+                <p class="message-text">"Welcome to AIT. In an era dominated by rapid artificial intelligence shifts, automated engineering platforms, and complex management matrices, our focus remains on strengthening foundational values. We don't just teach code or equations; we teach critical thinking and system architecture. We are preparing students to navigate the problems of 2030 and beyond."</p>
+            </div>
+        </div>
+
+        <!-- Principal Message -->
+        <div class="message-card" data-reveal="slide-up">
+            <div class="message-img">
+                <div style="background-color: var(--bg-tertiary); width:100%; height:100%; display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-user-graduate" style="font-size: 6rem; color: var(--text-light);"></i>
+                </div>
+            </div>
+            <div class="message-content">
+                <h3>Prof. (Dr.) Meenakshi Sharma</h3>
+                <div class="message-designation">Principal, Apex Institute of Technology</div>
+                <p class="message-text">"Academics at AIT is a dynamic synthesis of experiments, seminars, and live projects. Our dedicated team of 350+ faculty members supports students at every step. We work on student-centric frameworks, where every lab is open for experimentation, every library shelf supports creative ideas, and every career drive aligns with potential. Join us to find your true potential."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accreditations & Affiliations -->
+    <section id="accreditations" class="section section-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>Accreditations & Affiliations</h2>
+                <p>AIT standards are monitored and verified by top national and global licensing authorities.</p>
+            </div>
+            <div class="accreditation-grid">
+                <div class="accred-logo" data-reveal="zoom-in">
+                    <div class="accred-badge">NAAC</div>
+                    <h4>Grade A++</h4>
+                    <p style="font-size: 0.85rem; margin-bottom: 0;">Highest possible rank in institutional standards and operations.</p>
+                </div>
+                <div class="accred-logo" data-reveal="zoom-in">
+                    <div class="accred-badge" style="background-color: var(--primary); color: var(--text-white);">NBA</div>
+                    <h4>CSE & ECE Accredited</h4>
+                    <p style="font-size: 0.85rem; margin-bottom: 0;">Syllabus and labs recognized for high engineering precision.</p>
+                </div>
+                <div class="accred-logo" data-reveal="zoom-in">
+                    <div class="accred-badge" style="background-color: var(--secondary); color: var(--text-white);">AICTE</div>
+                    <h4>Approved Campus</h4>
+                    <p style="font-size: 0.85rem; margin-bottom: 0;">Certified technical programs complying with national standards.</p>
+                </div>
+                <div class="accred-logo" data-reveal="zoom-in">
+                    <div class="accred-badge" style="background-color: #3b82f6; color: var(--text-white);">Affiliation</div>
+                    <h4>State University</h4>
+                    <p style="font-size: 0.85rem; margin-bottom: 0;">Degrees are awarded by the State Technical University.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rankings & Awards Section -->
+    <section class="section container" data-reveal="slide-up">
+        <div class="section-header">
+            <h2>Rankings & Awards</h2>
+            <p>Our commitment to excellence has earned us top slots in national education rankings.</p>
+        </div>
+        <div class="grid-4" style="text-align: center;">
+            <div class="card" style="padding: 24px;">
+                <i class="fas fa-trophy" style="font-size: 2rem; color: var(--accent); margin-bottom: 12px;"></i>
+                <h4>Ranked #18</h4>
+                <p style="margin-bottom: 0; font-size: 0.85rem;">National Institutional Ranking Framework (NIRF) in regional colleges.</p>
+            </div>
+            <div class="card" style="padding: 24px;">
+                <i class="fas fa-building" style="font-size: 2rem; color: var(--primary-light); margin-bottom: 12px;"></i>
+                <h4>Best Infrastructure</h4>
+                <p style="margin-bottom: 0; font-size: 0.85rem;">Recognized by State Higher Education Board for lab and sports facilities.</p>
+            </div>
+            <div class="card" style="padding: 24px;">
+                <i class="fas fa-handshake" style="font-size: 2rem; color: var(--secondary); margin-bottom: 12px;"></i>
+                <h4>Excellent Placements</h4>
+                <p style="margin-bottom: 0; font-size: 0.85rem;">Awarded 'Outstanding Placement Record' at National HR Conclave 2025.</p>
+            </div>
+            <div class="card" style="padding: 24px;">
+                <i class="fas fa-flask" style="font-size: 2rem; color: var(--primary-dark); margin-bottom: 12px;"></i>
+                <h4>Research Incubator</h4>
+                <p style="margin-bottom: 0; font-size: 0.85rem;">Granted 'Innovation Incubator Center of Excellence' by Innovation Council.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-widget footer-about">
+                <a href="../index.html" class="footer-logo">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="footer-logo-text">
+                        APEX TECH
+                        <span>INSTITUTE OF TECHNOLOGY</span>
+                    </div>
+                </a>
+                <p>Nurturing professional engineers and leaders since 1999. Fully accredited and globally recognized research institution.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About College</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="placements.html">Placements</a></li>
+                    <li><a href="events.html">Upcoming Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Departments</h3>
+                <ul class="footer-links">
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Information Technology</a></li>
+                    <li><a href="departments.html">Artificial Intelligence</a></li>
+                    <li><a href="departments.html">Electronics & Comm</a></li>
+                    <li><a href="departments.html">Civil Engineering</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget footer-contact">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>100 Apex University Road, Technology Campus, India</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>admissions@apextech.edu</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Apex Institute of Technology. All Rights Reserved. Designed with Excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top" aria-label="Scroll to Top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="../script.js"></script>
+</body>
+</html>

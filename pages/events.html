@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upcoming Events & Symposia | Apex Institute of Technology</title>
+    <meta name="description" content="Join our upcoming workshops, hackathons, and cultural festivals. Track timelines with our event countdown at Apex Institute of Technology.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- Preloader Screen -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container navbar">
+            <a href="../index.html" class="logo">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="logo-text">
+                    APEX TECH
+                    <span>INSTITUTE OF TECHNOLOGY</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu Links -->
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li>
+                    <a href="about.html">About <i class="fas fa-chevron-down" style="font-size: 0.75rem;"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html#history">History</a></li>
+                        <li><a href="about.html#vision">Vision & Mission</a></li>
+                        <li><a href="about.html#messages">Messages</a></li>
+                        <li><a href="about.html#accreditations">Accreditations</a></li>
+                    </ul>
+                </li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="placements.html">Placements</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- Controls (Theme Switch, Apply Now, Hamburger) -->
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="admissions.html#apply-form" class="apply-btn">Apply Now</a>
+                <button id="hamburger" class="hamburger" aria-label="Open Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-overlay" class="mobile-nav-overlay"></div>
+    <nav id="mobile-nav" class="mobile-nav">
+        <div class="mobile-nav-header">
+            <span class="logo-text" style="color: var(--text-primary);">
+                APEX TECH
+            </span>
+            <button id="mobile-nav-close" class="mobile-nav-close" aria-label="Close Navigation Menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li>
+                <a href="#">About <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-dropdown">
+                    <li><a href="about.html#history">History</a></li>
+                    <li><a href="about.html#vision">Vision & Mission</a></li>
+                    <li><a href="about.html#messages">Messages</a></li>
+                </ul>
+            </li>
+            <li><a href="departments.html">Departments</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Banner Section -->
+    <section class="page-banner" style="background-image: url('../assets/images/campus/hero1.png');">
+        <div class="container page-banner-content">
+            <div class="breadcrumbs">
+                <a href="../index.html">Home</a>
+                <span>/</span>
+                <span>Events</span>
+            </div>
+            <h1>College Events</h1>
+        </div>
+    </section>
+
+    <!-- Countdown & Events List -->
+    <section class="section container">
+        
+        <!-- Live Countdown Widget -->
+        <div class="event-countdown-container" data-reveal="fade-in">
+            <div class="event-countdown-info">
+                <h3>🚀 Next Big Event: National Hackathon 2026</h3>
+                <p style="margin-bottom: 0;">Prepare your systems and build team compositions. Countdown is live!</p>
+            </div>
+            <!-- Targets in JS: days, hours, minutes, seconds -->
+            <div id="countdown-timer" class="countdown-timer" data-target-date="2026-08-28T09:00:00">
+                <div class="timer-segment">
+                    <div id="days" class="timer-num">00</div>
+                    <div class="timer-label">Days</div>
+                </div>
+                <div class="timer-segment">
+                    <div id="hours" class="timer-num">00</div>
+                    <div class="timer-label">Hours</div>
+                </div>
+                <div class="timer-segment">
+                    <div id="minutes" class="timer-num">00</div>
+                    <div class="timer-label">Mins</div>
+                </div>
+                <div class="timer-segment">
+                    <div id="seconds" class="timer-num">00</div>
+                    <div class="timer-label">Secs</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Events Grid -->
+        <div class="grid-3" style="margin-top: 50px;">
+            
+            <!-- Event 1 (Hackathon) -->
+            <div class="card" data-reveal="slide-up">
+                <div class="card-img" style="background-color: var(--bg-tertiary); display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-terminal" style="font-size: 5rem; color: var(--primary);"></i>
+                </div>
+                <div class="card-body">
+                    <span class="admission-badge" style="background-color: var(--primary-light); color: var(--text-white);">Hackathon</span>
+                    <h3 style="margin-top: 10px;">National Hackathon 2026</h3>
+                    <div class="event-card-meta">
+                        <span>📅 Aug 28, 2026</span>
+                        <span>📍 Central Computing Lab</span>
+                    </div>
+                    <p style="font-size: 0.9rem;">Join the 36-hour code sprint to build solutions for green tech. Prizes up to ₹2,00,000.</p>
+                    <button class="btn btn-primary" style="width: 100%; padding: 10px;" onclick="showToast('✔ Successfully Registered for National Hackathon 2026!', 'success')">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 2 (Workshop) -->
+            <div class="card" data-reveal="slide-up">
+                <div class="card-img" style="background-color: var(--bg-tertiary); display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-project-diagram" style="font-size: 5rem; color: var(--secondary);"></i>
+                </div>
+                <div class="card-body">
+                    <span class="admission-badge" style="background-color: var(--secondary); color: var(--text-white);">Workshop</span>
+                    <h3 style="margin-top: 10px;">Generative AI Workshop</h3>
+                    <div class="event-card-meta">
+                        <span>📅 Jul 18, 2026</span>
+                        <span>📍 Seminar Hall B</span>
+                    </div>
+                    <p style="font-size: 0.9rem;">Hands-on coding session training Large Language Models. Certificate awarded upon completion.</p>
+                    <button class="btn btn-primary" style="width: 100%; padding: 10px;" onclick="showToast('✔ Successfully Registered for Generative AI Workshop!', 'success')">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 3 (Symposium) -->
+            <div class="card" data-reveal="slide-up">
+                <div class="card-img" style="background-color: var(--bg-tertiary); display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-university" style="font-size: 5rem; color: var(--accent);"></i>
+                </div>
+                <div class="card-body">
+                    <span class="admission-badge" style="background-color: var(--accent); color: var(--text-primary);">Symposium</span>
+                    <h3 style="margin-top: 10px;">Tech Symposium 2026</h3>
+                    <div class="event-card-meta">
+                        <span>📅 Sep 05, 2026</span>
+                        <span>📍 College Auditorium</span>
+                    </div>
+                    <p style="font-size: 0.9rem;">Annual engineering project showcase. Meets with top industry recruiters, managers, and dean.</p>
+                    <button class="btn btn-primary" style="width: 100%; padding: 10px;" onclick="showToast('✔ Successfully Registered for Tech Symposium 2026!', 'success')">Register Now</button>
+                </div>
+            </div>
+
+            <!-- Event 4 (Fest) -->
+            <div class="card" data-reveal="slide-up">
+                <div class="card-img" style="background-color: var(--bg-tertiary); display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-guitar" style="font-size: 5rem; color: var(--primary-light);"></i>
+                </div>
+                <div class="card-body">
+                    <span class="admission-badge" style="background-color: #ec4899; color: var(--text-white);">Cultural Fest</span>
+                    <h3 style="margin-top: 10px;">Apex Carnival 2026</h3>
+                    <div class="event-card-meta">
+                        <span>📅 Oct 10, 2026</span>
+                        <span>📍 Open Air Theatre</span>
+                    </div>
+                    <p style="font-size: 0.9rem;">Enjoy band performances, dramatics, arts highlights, food stalls, and DJ nights at the campus.</p>
+                    <button class="btn btn-primary" style="width: 100%; padding: 10px;" onclick="showToast('✔ Ticket Booked for Apex Carnival 2026!', 'success')">Get Tickets</button>
+                </div>
+            </div>
+
+            <!-- Event 5 (Sports) -->
+            <div class="card" data-reveal="slide-up">
+                <div class="card-img" style="background-color: var(--bg-tertiary); display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-running" style="font-size: 5rem; color: var(--secondary);"></i>
+                </div>
+                <div class="card-body">
+                    <span class="admission-badge" style="background-color: var(--accent); color: var(--text-primary);">Sports Meet</span>
+                    <h3 style="margin-top: 10px;">Annual Sports Meet</h3>
+                    <div class="event-card-meta">
+                        <span>📅 Nov 02, 2026</span>
+                        <span>📍 AIT Sports Complex</span>
+                    </div>
+                    <p style="font-size: 0.9rem;">Athletics, cricket leagues, football runs, and table tennis divisions. Register for teams.</p>
+                    <button class="btn btn-primary" style="width: 100%; padding: 10px;" onclick="showToast('✔ Registered for Sports Meet!', 'success')">Register Teams</button>
+                </div>
+            </div>
+
+            <!-- Event 6 (Seminar) -->
+            <div class="card" data-reveal="slide-up">
+                <div class="card-img" style="background-color: var(--bg-tertiary); display:flex; justify-content:center; align-items:center;">
+                    <i class="fas fa-chalkboard-teacher" style="font-size: 5rem; color: var(--text-light);"></i>
+                </div>
+                <div class="card-body">
+                    <span class="admission-badge" style="background-color: var(--primary); color: var(--text-white);">Seminar</span>
+                    <h3 style="margin-top: 10px;">Research Methodology</h3>
+                    <div class="event-card-meta">
+                        <span>📅 Dec 12, 2026</span>
+                        <span>📍 Conference Hall 1</span>
+                    </div>
+                    <p style="font-size: 0.9rem;">Seminar on writing IEEE standard research journals, indexing, and patent filing parameters.</p>
+                    <button class="btn btn-primary" style="width: 100%; padding: 10px;" onclick="showToast('✔ Successfully Registered for Research Seminar!', 'success')">Register Now</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-widget footer-about">
+                <a href="../index.html" class="logo">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="footer-logo-text">
+                        APEX TECH
+                        <span>INSTITUTE OF TECHNOLOGY</span>
+                    </div>
+                </a>
+                <p>Nurturing professional engineers and leaders since 1999. Fully accredited and globally recognized research institution.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About College</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="placements.html">Placements</a></li>
+                    <li><a href="events.html">Upcoming Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Departments</h3>
+                <ul class="footer-links">
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Information Technology</a></li>
+                    <li><a href="departments.html">Artificial Intelligence</a></li>
+                    <li><a href="departments.html">Electronics & Comm</a></li>
+                    <li><a href="departments.html">Civil Engineering</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget footer-contact">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>100 Apex University Road, Technology Campus, India</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>admissions@apextech.edu</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Apex Institute of Technology. All Rights Reserved. Designed with Excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top" aria-label="Scroll to Top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="../script.js"></script>
+</body>
+</html>
